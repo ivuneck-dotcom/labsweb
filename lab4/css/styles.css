@@ -1,0 +1,110 @@
+*,
+*:before,
+*:after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-image: url('../img/todo/bg.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container{
+     width: 40%;
+     top: 50%;
+     left: 50%;
+     background: rgb(22, 22, 22);
+     border-radius: 10px;
+     min-width: 450px;
+     position: absolute;
+     min-height: 100px;
+     transform: translate(-50%,-50%);
+}
+
+#newtask{
+     position: relative;
+     padding: 30px 20px;
+}
+
+#newtask input{
+     width: 88%;
+     height: 45px;
+     padding: 12px;
+     color: #111111;
+     font-weight: 500;
+     position: relative;
+     border-radius: 5px;
+     font-family: 'Poppins',sans-serif;
+     font-size: 15px;
+     border: 2px solid #d1d3d4;
+}
+
+#newtask input:focus{
+     outline: none;
+}
+
+#newtask button{
+     background-image: url('../img/todo/icon_go.png');
+     background-size: cover;
+     background-position: center;
+     background-attachment: fixed;
+     position: relative;
+     float: right;
+     font-weight: 500;
+     font-size: 16px;
+     border: none;
+     color: #000000;
+     cursor: pointer;
+     outline: none;
+     width: 45px;
+     height: 45px;
+     border-radius: 5px;
+     font-family: 'Poppins',sans-serif;
+}
+
+#tasks{
+     border-radius: 10px;
+     width: 100%;
+     position: relative;
+     background-color: #ffffff;
+     padding: 30px 20px;
+     margin-top: 10px;
+}
+
+.task{
+     border-radius: 5px;
+     align-items: center;
+     justify-content: space-between;
+     border: 1px solid #000000;
+     cursor: pointer;
+     background-color: #9f9f9f;
+     height: 50px;
+     margin-bottom: 8px;
+     padding: 5px 10px;
+     display: flex; 
+}
+
+.task span{
+     font-family: 'Poppins',sans-serif;
+     font-size: 15px;
+     font-weight: 400;
+}
+
+.task button{
+     background-image: url('../img/todo/icon_del.png');
+     background-size: cover;
+     background-position: center;
+     background-attachment: fixed;
+     color: #ffffff;
+     border: none;
+     cursor: pointer;
+     outline: none;
+     height: 100%;
+     width: 40px;
+     border-radius: 5px;
+}

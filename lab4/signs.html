@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дорожные знаки</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+
+    <style>
+        .ui-tooltip {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            padding: 5px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Дорожные знаки</h1>
+    
+    <p>
+        <img src="img/signs/1_1.svg" class="tooltip" data-hint="1.1 Железнодорожный переезд со шлагбаумом">
+        <img src="img/signs/1_2.svg" class="tooltip" data-hint="1.2 Железнодорожный переезд без шлагбаума">
+        <img src="img/signs/1_10.svg" class="tooltip" data-hint="1.10 Выезд на набережную">
+        <img src="img/signs/1_11_1.svg" class="tooltip" data-hint="1.11.1 Опасный поворот (правый)">
+        <img src="img/signs/1_11_2.svg" class="tooltip" data-hint="1.11.2 Опасный поворот (левый)">
+    </p>
+    
+    <p>
+        <img src="img/signs/1_13.svg" class="tooltip" data-hint="1.13 Крутой спуск">
+        <img src="img/signs/1_14.svg" class="tooltip" data-hint="1.14 Крутой подъём">
+        <img src="img/signs/1_15.svg" class="tooltip" data-hint="1.15 Скользкая дорога">
+        <img src="img/signs/1_16.svg" class="tooltip" data-hint="1.16 Неровная дорога">
+        <img src="img/signs/1_17.svg" class="tooltip" data-hint="1.17 Искусственная неровность">
+    </p>
+
+    <p>
+        <img src="img/signs/1_18.svg" class="tooltip" data-hint="1.18.Выброс гравия">
+        <img src="img/signs/1_19.svg" class="tooltip" data-hint="1.19.Опасная обочина">
+        <img src="img/signs/1_21.svg" class="tooltip" data-hint="1.21.Двустороннее движение">
+        <img src="img/signs/1_23.svg" class="tooltip" data-hint="1.23.Дети">
+        <img src="img/signs/1_25.svg" class="tooltip" data-hint="1.25.Дорожные работы">
+    </p>
+
+    <script>
+        $(function () {
+            $(document).tooltip({
+                items: "img.tooltip",
+                content: function () {
+                    return $(this).data('hint');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
