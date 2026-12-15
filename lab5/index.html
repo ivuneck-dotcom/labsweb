@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Как работает интернет: от запроса до ответа — Наука рядом</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="wrap topbar__inner">
+        <a href="#" class="logo">
+            <img src="img/logo.png" alt="Логотип «Наука рядом»" class="logo__img">
+            <span class="logo__text">
+                <strong>Наука рядом</strong>
+                <small>Понятно о сложном мире</small>
+            </span>
+        </a>
+
+        <nav class="topnav">
+            <a href="#">Главная</a>
+            <a href="#" class="topnav__active">Наука</a>
+            <a href="#">Космос</a>
+            <a href="#">Технологии</a>
+            <a href="#">Природа</a>
+            <a href="#">Архив</a>
+        </nav>
+
+        <form class="search" role="search">
+            <input type="search" placeholder="Поиск по сайту..." aria-label="Поиск по сайту">
+            <button type="submit">Найти</button>
+        </form>
+
+        <a href="#" class="login">Войти</a>
+    </div>
+</header>
+
+<div class="wrap">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="#">Главная</a> › <a href="#">Наука</a> › <a href="#">Интернет</a> › <span>Как работает интернет</span>
+    </nav>
+</div>
+
+<main>
+    <div class="wrap layout">
+
+        <article class="article">
+            <header class="article__head">
+                <p class="kicker">Технологии</p>
+                <h1>Как работает интернет: от запроса до ответа</h1>
+                <p class="lead">Каждый день мы открываем десятки сайтов и не задумываемся, что происходит за долю секунды между нажатием на ссылку и появлением страницы. Разберём, какой путь проходит запрос и какие протоколы за это отвечают.</p>
+
+                <div class="meta-row">
+                    <img src="img/author.jpg" alt="Иван Наумович" class="meta-row__avatar">
+                    <div class="meta-row__who">
+                        <strong>Иван Наумович</strong>
+                        <span>Научный редактор</span>
+                    </div>
+                    <span class="meta-row__item"><time datetime="2026-03-12">12 марта 2026</time></span>
+                    <span class="meta-row__item">8 мин чтения</span>
+                </div>
+            </header>
+
+            <section>
+                <h2>Что такое интернет и как он устроен</h2>
+                <p>Интернет — это не одна большая сеть и не единый компьютер. Это множество соединённых между собой сетей, которые общаются по общим правилам. Эти правила называются <mark>протоколами</mark>, и именно благодаря им устройства разных производителей и операционных систем могут понимать друг друга.</p>
+                <p>Когда ты вводишь адрес сайта, браузеру нужно выполнить несколько шагов: узнать <mark>IP-адрес</mark> сервера, установить соединение, отправить запрос и получить ответ. Всё это обычно занимает меньше секунды, но за этой секундой скрывается целая цепочка действий.</p>
+
+                <blockquote class="quote">
+                    <p>«Интернет — это не про провода и серверы. Это про договорённости: одинаковые правила позволяют разным машинам понимать друг друга без переводчика».</p>
+                    <cite>— Иван Наумович, научный редактор</cite>
+                </blockquote>
+            </section>
+
+            <section>
+                <h2>Основные этапы запроса</h2>
+                <p>Путь от нажатия на ссылку до появления страницы состоит из нескольких последовательных шагов. Если хотя бы один из них не сработает, сайт не откроется.</p>
+                <ul>
+                    <li>проверка локального кеша браузера;</li>
+                    <li>DNS-запрос — получение IP-адреса сервера;</li>
+                    <li>установка TCP-соединения;</li>
+                    <li>отправка HTTP-запроса и получение ответа;</li>
+                    <li>отрисовка страницы на экране.</li>
+                </ul>
+
+                <div class="callout">
+                    <span class="callout__icon">✦</span>
+                    <p><strong>Хорошая новость:</strong> современные браузеры кешируют не только страницы, но и DNS-ответы, поэтому повторное открытие сайта занимает в разы меньше времени.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>DNS: адресная книга интернета</h2>
+                <p>Люди запоминают имена сайтов, а компьютеры работают с числами. За перевод имени в IP-адрес отвечает система <mark>DNS</mark> (Domain Name System). Браузер отправляет запрос на DNS-сервер, тот ищет нужную запись и возвращает адрес, по которому находится сервер.</p>
+
+                <div class="infographic">
+                    <div class="infographic__img">
+                        <img src="img/scheme1.png" alt="Схема работы DNS: браузер, DNS-сервер и сервер сайта">
+                    </div>
+                    <ol class="steps">
+                        <li>Браузер проверяет кеш и файл hosts.</li>
+                        <li>Запрос уходит на DNS-сервер провайдера.</li>
+                        <li>Сервер ищет запись в иерархии доменов.</li>
+                        <li>Браузер получает IP-адрес и устанавливает соединение.</li>
+                    </ol>
+                </div>
+            </section>
+
+            <section>
+                <h2>Протоколы</h2>
+                <p>Интернет работает по принципу стека: каждый уровень отвечает за свою задачу, а вместе они обеспечивают передачу данных. Протоколы нижних уровней «не знают», что именно передают — им важно доставить пакеты по адресу и в целости.</p>
+
+                <figure>
+                    <img src="img/scheme2.png" alt="Стек протоколов интернета: HTTP, TCP, IP, Ethernet">
+                    <figcaption>Рис. 2. Стек протоколов: HTTP, TCP, IP, Ethernet</figcaption>
+                </figure>
+
+                <p>Верхний уровень занимают прикладные протоколы. <mark>HTTPS</mark> — основной из них: именно по нему браузер общается с сервером. Он представляет собой обычный HTTP, но с шифрованием. Данные между браузером и сервером передаются в зашифрованном виде, поэтому их сложно перехватить или подменить.</p>
+                <p>Ниже расположен транспортный уровень — протокол TCP. Он отвечает за надёжную доставку: разбивает данные на пакеты, следит, чтобы они пришли в нужном порядке, и запрашивает повторную отправку, если что-то потерялось.</p>
+                <p>Ещё ниже — сетевой уровень, где работает протокол IP. Он занимается адресацией и маршрутизацией: определяет, по какому пути отправить пакет, чтобы он добрался до нужного сервера.</p>
+
+                <div class="fact">
+                    <span class="fact__icon">i</span>
+                    <p>С 1990 года число сайтов выросло с 2,6 млн до более чем 1 млрд, а средняя скорость загрузки страницы сократилась почти в 100 раз.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Читайте также</h2>
+                <div class="readmore">
+                    <a href="#" class="readmore__card">
+                        <img src="img/read_1.png" alt="Иллюстрация к статье про DNS">
+                        <h4>Как работает DNS</h4>
+                        <p>Адресная книга интернета простыми словами.</p>
+                    </a>
+                    <a href="#" class="readmore__card">
+                        <img src="img/read_2.png" alt="Иллюстрация к статье про TCP">
+                        <h4>Что такое TCP и зачем он нужен</h4>
+                        <p>Как данные доходят до адресата без потерь.</p>
+                    </a>
+                    <a href="#" class="readmore__card">
+                        <img src="img/read_3.png" alt="Иллюстрация к статье про HTTPS">
+                        <h4>HTTPS: как работает шифрование</h4>
+                        <p>Почему в адресной строке появляется замок.</p>
+                    </a>
+                </div>
+            </section>
+
+            <section class="comments">
+                <h2>Комментарии (2)</h2>
+
+                <form class="comment-form">
+                    <label for="c-text">Ваш комментарий</label>
+                    <textarea id="c-text" rows="3" placeholder="Оставьте свой комментарий..."></textarea>
+                    <button type="submit">Отправить</button>
+                </form>
+
+                <article class="comment">
+                    <div class="comment__avatar">М</div>
+                    <div class="comment__body">
+                        <strong>Мария Соколова</strong>
+                        <time datetime="2026-03-13">13 марта 2026</time>
+                        <p>Наконец-то статья, где про DNS и TCP написано без пугающих терминов. Спасибо!</p>
+                    </div>
+                </article>
+
+                <article class="comment">
+                    <div class="comment__avatar">Д</div>
+                    <div class="comment__body">
+                        <strong>Дмитрий Волков</strong>
+                        <time datetime="2026-03-14">14 марта 2026</time>
+                        <p>Было бы здорово увидеть продолжение про IPv6 и CDN. Очень доступно написано.</p>
+                    </div>
+                </article>
+            </section>
+        </article>
+
+        <aside class="sidebar">
+
+            <section class="side-card">
+                <h3>Содержание статьи</h3>
+                <ol class="toc">
+                    <li><a href="#">Что такое интернет и как он устроен</a></li>
+                    <li><a href="#">Основные этапы запроса</a></li>
+                    <li><a href="#">DNS: адресная книга интернета</a></li>
+                    <li><a href="#">Протоколы</a></li>
+                </ol>
+            </section>
+
+            <section class="side-card">
+                <h3>Популярные материалы</h3>
+                <a href="#" class="pop">
+                    <img src="img/pop1.png" alt="Иллюстрация к статье про интернет вещей">
+                    <span>
+                        <strong>Интернет вещей: как устройства находят общий язык</strong>
+                        <time datetime="2026-03-05">5 марта 2026</time>
+                    </span>
+                </a>
+                <a href="#" class="pop">
+                    <img src="img/pop2.png" alt="Иллюстрация к статье про нейросети">
+                    <span>
+                        <strong>Нейросети: почему они работают не как мозг</strong>
+                        <time datetime="2026-02-28">28 февраля 2026</time>
+                    </span>
+                </a>
+                <a href="#" class="pop">
+                    <img src="img/pop3.png" alt="Иллюстрация к статье про квантовые вычисления">
+                    <span>
+                        <strong>Квантовые вычисления: что уже реально</strong>
+                        <time datetime="2026-02-21">21 февраля 2026</time>
+                    </span>
+                </a>
+            </section>
+
+            <section class="side-card author">
+                <h3>Об авторе</h3>
+                <img src="img/author.jpg" alt="Фото автора — Иван Наумович">
+                <strong>Иван Наумович</strong>
+                <span>Научный редактор</span>
+                <p>Преподаватель наивысшей категории, заслуженный звездочёт, домент кафедры интернет-соединений. Пишет о сетях и технологиях простым языком.</p>
+                <a href="#">Все статьи автора →</a>
+            </section>
+
+        </aside>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="wrap">
+        <div class="footer__grid">
+
+            <div>
+                <div class="footer__logo">
+                    <img src="img/logo.png" alt="Логотип «Наука рядом»">
+                    <strong>Наука рядом</strong>
+                </div>
+                <div class="socials">
+                    <a href="#" aria-label="ВКонтакте">VK</a>
+                    <a href="#" aria-label="Telegram">TG</a>
+                    <a href="#" aria-label="YouTube">YT</a>
+                </div>
+            </div>
+
+            <div>
+                <h3>Разделы</h3>
+                <ul>
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#">Наука</a></li>
+                    <li><a href="#">Космос</a></li>
+                    <li><a href="#">Технологии</a></li>
+                    <li><a href="#">Природа</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Для читателей</h3>
+                <ul>
+                    <li><a href="#">Архив статей</a></li>
+                    <li><a href="#">Подписка на новости</a></li>
+                    <li><a href="#">Правила комментариев</a></li>
+                    <li><a href="#">Частые вопросы</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Контакты</h3>
+                <address>
+                    <p>Россия, Йошкар-Ола, улица Петрова, 23</p>
+                    <p><a href="mailto:naum123@gmail.com">naum123@gmail.com</a></p>
+                </address>
+            </div>
+
+            <div>
+                <h3>Подпишитесь на новости</h3>
+                <form class="subscribe">
+                    
+                    <input type="email" id="sub-email" placeholder="Ваш e-mail" required>
+                    <button type="submit">Подписаться</button>
+                </form>
+                <p class="subscribe__note">Будьте в курсе новых статей</p>
+            </div>
+
+        </div>
+
+        <div class="footer__bottom">
+            <span>© 2026 Наука рядом. Все права защищены.</span>
+            <span>
+                <a href="#">Карта сайта</a> ·
+                <a href="#">Политика конфиденциальности</a> ·
+                <a href="#">Пользовательское соглашение</a>
+            </span>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
