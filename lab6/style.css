@@ -1,0 +1,189 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+    --ink: #2b1d22; --wine: #702137; --gold: #f1cc97; --link: #822a42;
+    --paper: #fffcf8; --line: #eeeae4; --speed: .3s ease;
+}
+body { width: 100%; margin: 0; font: 17px/1.3 Georgia, "Times New Roman", serif; background: var(--paper); color: var(--ink); }
+a { color: inherit; text-decoration: none; transition: color var(--speed), transform var(--speed); }
+a:hover { color: #a45b20; }
+:focus { outline: 2px solid #b07838; outline-offset: 3px; }
+img { display: block; width: 100%; }
+small { display: block; font-size: 15px; }
+h1,h2,h3 { font-weight: normal; letter-spacing: -.025em; }
+h2 { font-size: 37px; }
+nav,.bar,.brand,.social,.bottom,.heading,.caption,.dots { display: flex; align-items: center; justify-content: space-between; }
+/* Шапка */
+.bar { height: 84px; padding: 0 4%; font: 15px 'Segoe UI', sans-serif; }
+.brand { font: bold 24px Georgia, "Times New Roman", serif; gap: 9px; }
+.brand img { width: 61px; mix-blend-mode: multiply; }
+.brand small { font: 15px 'Segoe UI', sans-serif; color: #56514d; }
+nav { gap: 25px; }
+header nav { margin-left: 47px; }
+.search { width: 25px; }
+select { background: transparent; border: 0; font: inherit; }
+.button { display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 25px; background: var(--wine); color: white; font: 18px Georgia, "Times New Roman", serif; border-radius: 9px; }
+.button:hover,.button:focus { color: white; transform: scale(1.035); box-shadow: 0 4px 15px #0003; }
+.gold { background: var(--gold); color: var(--ink); }
+.gold:hover,.gold:focus { color: black; background: #f0d7b4; }
+.arrow::after { content: ' ⟶'; margin-left: 7px; }
+/* Главная экспозиция */
+.hero,#visit { position: relative; color: white; padding: 61px 46px 0; height: 470px; background: linear-gradient(90deg,#290810a6,transparent 65%), url(img/museum.jpg) center/cover; text-shadow: 0 1px 6px #0007; }
+.label,.caption { font-size: 15px; letter-spacing: 4px; text-transform: uppercase; }
+h1 { margin: 13px 0 19px; font-size: 74px; line-height: .83; }
+.lead { font-size: 19px; line-height: 25px; margin-bottom: 27px; }
+.hero .button { height: 49px; font-size: 17px; min-width: 180px; text-shadow: none; }
+.hero .outline { min-width: 148px; margin-left: 15px; background: #0003; border: 1px solid; }
+.note { position: absolute; right: 36px; top: 30px; font: italic 31px/1.14 'Segoe Print',cursive; transform: rotate(-17deg); text-align: center; }
+.caption { position: absolute; bottom: 25px; left: 46px; right: 46px; font-size: 13px; line-height: 19px; letter-spacing: 3px; }
+.caption span:last-child { text-align: right; }
+.dots { gap: 16px; position: absolute; left: 42%; bottom: 31px; }
+.dots i { border: 1px solid white; width: 12px; height: 12px; border-radius: 15px; }
+.dots i:first-child { width: 25px; background: white; }
+/* Преимущества */
+.benefits { display: grid; grid-template-columns: repeat(4,1fr); height: 104px; padding-top: 22px; background: #f8eee9; }
+.benefits div { display: flex; align-items: flex-start; gap: 21px; justify-content: center; font-size: 17px; }
+.benefits img { width: 41px; }
+.benefits div:nth-child(2) img { transform: rotate(-24deg); width: 50px; }
+.benefits small { margin-top: 6px; font: 15px 'Segoe UI',sans-serif; }
+/* Выставки и коллекции */
+.group { width: 92%; margin: 0 auto; }
+.heading { height: 86px; padding-top: 13px; }
+.arrow:not(.button) { color: var(--link); }
+.cards { display: grid; grid-template-columns: 1.06fr 1.05fr 1fr; gap: 13px; }
+article { background: linear-gradient(#fff,#f9f7f3); border-radius: 9px; overflow: hidden; box-shadow: 0 0 3px #36220720; height: 387px; position: relative; transition: box-shadow var(--speed); }
+article:hover { box-shadow: 0 9px 21px #36220726; }
+.photo { display: block; position: relative; overflow: hidden; height: 195px; }
+.photo img { height: 100%; object-fit: cover; transition: transform var(--speed), filter var(--speed); }
+.photo::before,.photo::after { position: absolute; inset: 0; opacity: 0; transition: opacity var(--speed); z-index: 1; }
+.photo::before { content: ''; background: #48102775; }
+.photo::after { content: 'Подробнее →'; color: white; display: grid; place-items: center; font-size: 19px; }
+.photo:is(:hover,:focus) img { transform: scale(1.07); filter: saturate(1.3); }
+.photo:is(:hover,:focus)::before,.photo:is(:hover,:focus)::after { opacity: 1; }
+article small,article p,h3 { margin: 12px 24px 0; }
+article small { font-size: 14px; }
+h3 { font-size: 26px; line-height: 1.08; margin-top: 9px; }
+article p { color: #3e3833; line-height: 24px; }
+article .arrow { position: absolute; bottom: 24px; left: 24px; }
+#collections .heading { height: 93px; padding-top: 22px; }
+#collections .cards { grid-template-columns: repeat(4,1fr); }
+#collections article { height: 241px; }
+#collections .photo { height: 141px; }
+#collections h3 { font-size: 22px; }
+#collections article p { font-size: 15px; margin-top: 4px; }
+/* Планирование визита и подвал */
+#visit { margin-top: 19px; height: 221px; border-radius: 0; padding-top: 24px; background: linear-gradient(90deg,#702137 0 48%,transparent 66%,#240911b8),url(img/art7.jpg) right center/52% auto no-repeat; }
+#visit p:not(.note) { margin: 4px 0 16px; }
+#visit .button { font-size: 21px; padding: 0 33px; text-shadow: none; }
+#visit .note { top: 101px; font-size: 25px; }
+footer .brand { font-size: 21px; }
+footer .brand img { width: 53px; }
+.social { gap: 21px; }
+.social a { display: grid; place-items: center; width: 33px; height: 33px; background: var(--wine); color: white; border-radius: 9px; font: bold 19px Arial; }
+.social a:nth-child(2) { transform: rotate(-30deg); border-radius: 50%; }
+.bottom { height: 56px; border-top: 1px solid var(--line); padding: 0 4%; font: 15px 'Segoe UI',sans-serif; color: #474e55; }
+em { font: italic 19px 'Segoe Print',cursive; }
+
+.hero { background-size: cover; background-position: 55% 32%; }
+.hero .label { font-size: 12px; }
+.hero .note { font-size: 19px; right: 24px; text-shadow: 0 1px 5px #210310; }
+.caption { font-size: 11px; }
+#visit .note { font-size: 19px; }
+#visit .button { font-size: 17px; height: 44px; }
+#visit { padding-top: 28px; }
+#visit p:not(.note) { margin: 8px 0 17px; }
+#collections h3 { margin-inline: 16px; }
+#collections article p { margin-inline: 16px; }
+#collections article { height: 228px; }
+.bar { font-size: 14px; }
+.bar .button { font-size: 15px; height: 42px; }
+.benefits small { font-size: 14px; }
+#shows article { display: flex; flex-direction: column; min-height: 380px; height: auto; padding-bottom: 60px; }
+#shows article .photo { flex-shrink: 0; }
+#shows article small { font-size: 14px; }
+#shows h3 { font-size: 25px; }
+.photo:focus { outline-offset: -4px; }
+@media (max-width: 1070px) {
+    .group { width: 94%; }
+    header nav { margin-left: 0; }
+    nav { gap: 12px; }
+    .bar { font-size: 13px; padding: 0 3%; }
+    .brand { font-size: 18px; }
+    .brand img { width: 43px; }
+    .benefits div { gap: 8px; font-size: 16px; }
+    .benefits small { font-size: 12px; }
+    #collections article { height: 250px; }
+    .social { gap: 6px; }
+    #visit { font-size: 15px; }
+}
+@media (max-width: 900px) {
+    .bar { height: auto; padding: 14px 3%; gap: 10px; flex-wrap: wrap; }
+    .bar nav { order: 4; width: 100%; justify-content: space-around; flex-wrap: wrap; }
+    .note,em { display: none; }
+    .hero { padding: 55px 25px 0; }
+    h1 { font-size: clamp(42px,8vw,64px); }
+    .hero .lead { font-size: 17px; line-height: 1.3; }
+    .benefits { grid-template-columns: repeat(2,1fr); height: auto; gap: 20px; padding: 18px; }
+    .benefits div { justify-content: flex-start; }
+
+    #collections .cards { grid-template-columns: repeat(2,1fr); }
+    #collections article { height: auto; padding-bottom: 14px; }
+    .cards { grid-template-columns: 1fr; }
+    #shows article { min-height: 350px; }
+    #visit { padding-inline: 20px; }
+    #visit p { max-width: 65%; }
+    #visit br { display: none; }
+}
+@media (max-width: 560px) {
+    .brand { font-size: 15px; gap: 4px; }
+    .brand small { font-size: 10px; }
+    .brand img { width: 32px; }
+    .bar .button { padding: 0 8px; font-size: 13px; height: 36px; }
+    .bar { gap: 7px; }
+    .bar nav { gap: 8px; font-size: 12px; }
+    .hero { padding: 60px 14px 0; height: 415px; background-position: 61% center; background-image: linear-gradient(90deg,#280811da,#27081044),url(img/museum.jpg); }
+    .hero .label { font-size: 10px; letter-spacing: 2px; }
+    .hero .lead { font-size: 15px; }
+    .hero .lead br { display: none; }
+    .hero .button { padding: 0 12px; min-width: 0; font-size: 14px; height: 40px; }
+    .hero .outline { margin-left: 3px; }
+    .caption { left: 14px; right: 14px; font-size: 9px; line-height: 13px; letter-spacing: 1px; }
+    .dots { bottom: 56px; left: 40%; gap: 6px; }
+    .dots i { width: 7px; height: 7px; }
+    .benefits { padding: 13px 6px; gap: 12px 4px; }
+    .benefits div { font-size: 14px; }
+    .benefits img,.benefits div:nth-child(2) img { width: 23px; }
+    .benefits small { font-size: 11px; }
+    h2 { font-size: 23px; }
+    .heading { height: 64px; font-size: 12px; padding: 0; }
+    #collections .heading { height: 65px; padding-top: 0; }
+    #collections h3,#collections article p { margin-inline: 7px; overflow-wrap: anywhere; }
+    #collections h3 { font-size: 16px; }
+    #collections article p { font-size: 13px; }
+    #collections .photo { height: 106px; }
+    #visit { padding: 22px 12px; height: auto; background-size: cover; }
+    #visit p { max-width: 90%; }
+    .social a { width: 26px; height: 26px; }
+    .bottom { font-size: 12px; }
+}
+@media (min-width: 561px) {
+    .hero { padding-top: 49px; }
+}
+@media (max-width: 560px) {
+    .hero .lead { max-width: 270px; }
+    .hero { background-position: 64% center; }
+}
+
+@media (min-width: 901px) {
+    .hero, #visit { padding-inline: 5%; }
+    .caption { left: 5%; right: 5%; }
+    .hero .note, #visit .note { right: 4%; }
+    .benefits { padding-inline: 2%; }
+}
+@media (max-width: 800px) {
+    #visit { background-size: cover; }
+}
+/* Фокус на верхней части скульптур в широких карточках */
+@media (min-width: 1200px) {
+    #shows article:nth-child(2) img { object-position: center 32%; }
+    #collections article:nth-child(2) img { object-position: center 21%; }
+}

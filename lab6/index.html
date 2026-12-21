@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Артмузей — выставки и коллекции</title>
+</head>
+<body id="top">
+<header class="bar">
+    <a class="brand" href="#top"><img src="img/logo.svg" alt=""><span>АРТМУЗЕЙ<small>Галерея искусств</small></span></a>
+    <nav><a href="#shows">Выставки</a><a href="#collections">Коллекции</a><a href="#visit">Посетителям</a><a href="#about">О музее</a></nav>
+    <a href="#shows" aria-label="Поиск"><img class="search" src="img/search.svg" alt=""></a>
+    <a class="button" href="#visit">Купить билет</a>
+    <select aria-label="Язык"><option>RU</option></select>
+</header>
+<main>
+    <section class="hero" id="about">
+        <p class="label">Постоянная экспозиция</p>
+        <h1>Искусство<br>объединяет</h1>
+        <p class="lead">Откройте для себя шедевры разных эпох.<br>От античной скульптуры до живописи<br>и графики наших дней.</p>
+        <a class="button gold arrow" href="#visit">Купить билет</a>
+        <a class="button outline" href="#shows">Подробнее</a>
+        <p class="note">Встреча<br>с прекрасным</p>
+        <div class="caption"><span>Классика<br>Современность<br>Новые открытия</span>
+            <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <span>Искусство<br>делает мир<br>ближе</span>
+        </div>
+    </section>
+    <section class="benefits" aria-label="Посетителям">
+        <div><img src="img/clock.svg" alt=""><p>Удобное<br>расписание<small>Ежедневно с 10:00</small></p></div>
+        <div><img src="img/ticket.svg" alt=""><p>Онлайн-билеты<small>Быстро и удобно</small></p></div>
+        <div><img src="img/audio.svg" alt=""><p>Аудиогид<small>На пяти языках</small></p></div>
+        <div><img src="img/pin.svg" alt=""><p>Удобное<br>расположение<small>В центре города</small></p></div>
+    </section>
+    <section class="group" id="shows">
+        <div class="heading"><h2>Текущие выставки</h2><a class="arrow" href="#shows">Смотреть все</a></div>
+        <div class="cards">
+            <article>
+                <a class="photo" href="#visit" aria-label="Маки у озера"><img src="img/art0.jpg" alt="Маки у озера"></a>
+                <small>10 марта — 30 июня</small><h3>Импрессионизм.<br>Цвет и воздух</h3>
+                <p>Полотна Моне, Сислея,<br>Ренуара и их друзей.</p><a class="arrow" href="#visit">Подробнее</a>
+            </article>
+            <article>
+                <a class="photo" href="#visit" aria-label="Мраморная голова"><img src="img/art1.jpg" alt="Мраморная голова"></a>
+                <small>1 февраля — 25 мая</small><h3>Италия Ренессанса</h3>
+                <p>Мастера Флоренции.<br>Скульптура, рисунки<br>и редкие эскизы.</p><a class="arrow" href="#visit">Подробнее</a>
+            </article>
+            <article>
+                <a class="photo" href="#visit" aria-label="Абстрактная композиция"><img src="img/art2.jpg" alt="Абстрактная композиция"></a>
+                <small>5 апреля — 20 июля</small><h3>Искусство XX века</h3>
+                <p>Геометрия цвета<br>и ритм авангарда.</p><a class="arrow" href="#visit">Подробнее</a>
+            </article>
+        </div>
+    </section>
+    <section class="group" id="collections">
+        <div class="heading"><h2>Коллекции музея</h2><a class="arrow" href="#collections">Смотреть все</a></div>
+        <div class="cards">
+            <article>
+                <a class="photo" href="#visit" aria-label="Парусники на закате"><img src="img/art3.jpg" alt="Парусники на закате"></a>
+                <h3>Живопись</h3>
+                <p>Более 2 300 работ</p>
+            </article>
+            <article>
+                <a class="photo" href="#visit" aria-label="Бронзовый конь"><img src="img/art4.jpg" alt="Бронзовый конь"></a>
+                <h3>Скульптура</h3>
+                <p>Более 540 экспонатов</p>
+            </article>
+            <article>
+                <a class="photo" href="#visit" aria-label="Этюды птиц"><img src="img/art5.jpg" alt="Этюды птиц"></a>
+                <h3>Графика</h3>
+                <p>Более 1 400 работ</p>
+            </article>
+            <article>
+                <a class="photo" href="#visit" aria-label="Расписная ваза"><img src="img/art6.jpg" alt="Расписная ваза"></a>
+                <h3>Декоративное искусство</h3>
+                <p>Более 850 экспонатов</p>
+            </article>
+        </div>
+    </section>
+    <section id="visit">
+        <h2>Планируйте визит</h2>
+        <p>Выберите удобную дату, приобретайте билеты онлайн<br>и знакомьтесь с искусством без очередей.</p>
+        <a class="button gold arrow" href="#visit">Купить билет</a>
+        <p class="note">Искусство<br>всегда рядом ♡</p>
+    </section>
+</main>
+<footer id="contacts">
+    <div class="bar"><a class="brand" href="#top"><img src="img/logo.svg" alt=""><span>АРТМУЗЕЙ<small>Галерея искусств</small></span></a>
+        <nav><a href="#shows">Выставки</a><a href="#collections">Коллекции</a><a href="#visit">Посетителям</a><a href="#about">О музее</a><a href="mailto:info@artmuseum.example">Контакты</a></nav>
+        <div class="social"><a href="https://vk.com/" aria-label="ВКонтакте">ᴠκ</a><a href="https://t.me/" aria-label="Телеграм">➤</a><a href="https://youtube.com/" aria-label="YouTube">▶</a><a href="https://instagram.com/" aria-label="Instagram">◎</a></div>
+    </div>
+    <div class="bottom">© 2026 Артмузей. Все права защищены.<em>Культура объединяет людей ♡</em></div>
+</footer>
+</body>
+</html>
