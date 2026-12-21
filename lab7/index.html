@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CloudBox — облачное хранилище</title>
+    <script defer src="script.js"></script>
+</head>
+<body>
+<div class="landing" id="home">
+    <header>
+        <a class="brand" href="#home"><img src="img/cloud.svg" alt="">CloudBox</a>
+        <nav><a href="#features">Возможности</a><a href="#plans">Тарифы</a><a href="#apps">Приложения</a><a href="#security">Безопасность</a><a href="#help">Поддержка</a></nav>
+        <a class="find" href="#files" aria-label="Найти файл"><img src="img/search.svg" alt=""></a>
+        <a class="login" href="#files">Войти</a>
+        <a class="primary" href="#files">Создать аккаунт</a>
+        <div class="switch"><button data-view="desktop">Desktop</button><button data-view="mobile">Mobile</button></div>
+        <details><summary aria-label="Меню">☰</summary><nav><a href="#features">Возможности</a><a href="#plans">Тарифы</a><a href="#apps">Приложения</a><a href="#files">Мои файлы</a></nav></details>
+    </header>
+    <main>
+        <section class="hero">
+            <div>
+                <h1>Ваши файлы <br>всегда с вами</h1>
+                <p>Личное облачное хранилище <br>для учёбы, работы и отдыха. <br><b>Доступ с любого устройства.</b></p>
+                <a class="primary" href="#files">Начать бесплатно →</a>
+                <a class="more" href="#features">Подробнее</a>
+            </div>
+            <div class="visual"><img src="img/devices.svg" alt="Ноутбук, планшет и телефон"></div>
+        </section>
+        <section class="benefits" aria-label="Преимущества">
+            <div><img src="img/screen.svg" alt="">Доступ с любых <br>устройств</div>
+            <div><img src="img/shield.svg" alt="">Надёжная <br>защита</div>
+            <div><img src="img/users.svg" alt="">Совместный <br>доступ к файлам</div>
+            <div><img src="img/sync.svg" alt="">Автоматическая <br>синхронизация</div>
+        </section>
+        <section id="plans">
+            <div class="heading"><h2>Тарифные планы</h2><div class="period"><button aria-pressed="true">Месяц</button><button aria-pressed="false">Год</button><span>−20%</span></div></div>
+            <div class="plans">
+                <article>
+                    <h3>Базовый</h3>
+                    <strong>10 ГБ</strong>
+                    <p>Бесплатно</p>
+                    <ul><li>Хранение файлов</li><li>Вход с 1 устройства</li><li>Базовая поддержка</li></ul>
+                    <a href="#files">Начать</a>
+                </article>
+                <article><span class="badge">Популярный</span>
+                    <h3>Плюс</h3>
+                    <strong>200 ГБ</strong>
+                    <p><b>299 ₽</b> <span>/ месяц</span></p>
+                    <ul><li>Хранение файлов</li><li>Синхронизация</li><li>Общий доступ</li><li>Приоритетная поддержка</li></ul>
+                    <a href="#files">Выбрать</a>
+                </article>
+                <article>
+                    <h3>Премиум</h3>
+                    <strong>2 ТБ</strong>
+                    <p><b>599 ₽</b> <span>/ месяц</span></p>
+                    <ul><li>Всё из тарифа «Плюс»</li><li>Гибкие настройки</li><li>Версии файлов за год</li><li>Защита данных</li></ul>
+                    <a href="#files">Выбрать</a>
+                </article>
+            </div>
+        </section>
+        <section id="features">
+            <div class="heading"><h2>Возможности</h2><a href="#files">Смотреть все →</a></div>
+            <div class="features">
+                <article><img src="img/upload.svg" alt=""><h3>Автозагрузка</h3><p>Сохраняйте фото и видео <br>прямо в облако</p></article>
+                <article><img src="img/share.svg" alt=""><h3>Совместная работа</h3><p>Делитесь файлами <br>с командой</p></article>
+                <article><img src="img/clock.svg" alt=""><h3>История версий</h3><p>Возвращайтесь к прошлым <br>версиям документов</p></article>
+                <article id="security"><img src="img/lock.svg" alt=""><h3>Безопасность</h3><p>Шифрование и защита <br>ваших данных</p></article>
+            </div>
+        </section>
+        <section class="drive" id="files" aria-label="Облачное хранилище">
+            <nav class="sidebar">
+                <a class="brand" href="#home"><img src="img/cloud.svg" alt="">CloudBox</a>
+                <a href="#home">Главная</a>
+                <a href="#files">Мои файлы</a>
+                <span>Общий доступ</span>
+                <span>Профиль</span>
+            </nav>
+            <header>
+                <h2>Мои файлы</h2>
+                <span>Иван</span>
+                <button class="primary" aria-label="Добавить файл">+</button>
+        
+            </header>
+            <section class="folders">
+                <input type="search" placeholder="Поиск файлов..." aria-label="Поиск файлов">
+                <h3>Папки</h3>
+                <div class="grid">
+                    <button><img src="img/folder.svg" alt=""><span>Документы<small>12 файлов</small></span></button>
+                    <button><img src="img/folder.svg" alt=""><span>Фото<small>246 файлов</small></span></button>
+                    <button><img src="img/folder.svg" alt=""><span>Учёба<small>16 файлов</small></span></button>
+                    <button><img src="img/folder.svg" alt=""><span>Работа<small>36 файлов</small></span></button>
+                    <button><img src="img/folder.svg" alt=""><span>Архив<small>7 файлов</small></span></button>
+                </div>
+            </section>
+            <section class="files">
+                <h3>Файлы</h3>
+                <div class="row">
+                    <img src="img/file.svg" alt="">
+                    <span>Презентация.pdf<small>2,4 МБ</small></span>
+                    <div class="actions"><button>Открыть</button><button>Поделиться</button></div>
+                </div>
+                <div class="row">
+                    <img src="img/file.svg" alt="">
+                    <span>Расписание.xlsx<small>57 КБ</small></span>
+                    <div class="actions"><button>Открыть</button><button>Поделиться</button></div>
+                </div>
+                <div class="row">
+                    <img src="img/file.svg" alt="">
+                    <span>Пейзаж.jpg<small>3,1 МБ</small></span>
+                    <div class="actions"><button>Открыть</button><button>Поделиться</button></div>
+                </div>
+            </section>
+            <aside id="space">
+                <h3>Хранилище</h3>
+                <progress value="3.6" max="10" aria-label="Занято 3,6 ГБ из 10 ГБ, свободно 6,4 ГБ">36%</progress>
+                <div class="legend"><span>Занято 3,6 ГБ</span><span>Свободно 6,4 ГБ</span><span>Всего 10 ГБ</span></div>
+            </aside>
+        </section>
+        <section id="apps">
+            <div>
+                <h2>Ваши файлы везде</h2>
+                <p>Приложения для всех популярных <br>платформ. Синхронизируйте данные <br>и работайте с комфортом.</p>
+                <div class="stores">
+                    <a href="#"><i>●</i><span><small>Загрузите в</small>App Store</span></a>
+                    <a href="#"><i>▶</i><span><small>Доступно в</small>Google Play</span></a>
+                    <a href="#"><i>⊞</i><span><small>Скачать для</small>Windows</span></a>
+                    <a href="#"><i>●</i><span><small>Загрузить для</small>macOS</span></a>
+                </div>
+            </div>
+            <div class="visual"><img src="img/apps.svg" alt="Файлы на разных устройствах"></div>
+        </section>
+    </main>
+    <footer id="help">
+        <div><a class="brand" href="#home"><img src="img/cloud.svg" alt="">CloudBox</a><p>Облако для ваших идей</p></div>
+        <div><b>Продукт</b><a href="#features">Возможности</a><a href="#plans">Тарифы</a><a href="#apps">Приложения</a></div>
+        <div><b>Компания</b><a href="#home">О нас</a><a href="#features">Блог</a><a href="#apps">Карьера</a><a href="#">Контакты</a></div>
+        <div><b>Поддержка</b><a href="#">Центр помощи</a><a href="#security">Безопасность</a><a href="#plans">Условия использования</a></div>
+        <div><div class="social"><a href="#" aria-label="ВКонтакте">ᴠκ</a><a href="#" aria-label="Телеграм">➤</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Instagram">◎</a></div><small>© 2026 CloudBox. Все права защищены.</small></div>
+    </footer>
+</div>
+</body>
+</html>
