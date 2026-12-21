@@ -1,4 +1,3 @@
-// Ручной выбор вида. При изменении ширины окна снова работает медиазапрос.
 const page = document.documentElement;
 const mobile = window.matchMedia('(max-width: 768px)');
 const buttons = document.querySelectorAll('[data-view]');
@@ -16,4 +15,3 @@ buttons.forEach(button => {
 });
 mobile.addEventListener('change', () => setView(''));
 setView('');
-
