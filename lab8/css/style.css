@@ -1,0 +1,33 @@
+body {color:#0b1c34;font-family:Arial,sans-serif}
+.container {max-width:1700px;width:96%}
+a:not(.btn) {color:inherit;text-decoration:none}
+.navbar-nav .active {color:#0566d8;border-bottom:2px solid}
+.navbar .header-action {display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:32px;min-height:38px;padding:0 4px;border:0;border-radius:6px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.header-action i {font-size:18px;line-height:1;font-style:normal}
+.navbar .header-action:is(:hover,:focus-visible) {color:#0566d8;background:#edf5ff}
+.navbar .header-action:focus-visible {outline:2px solid #0566d8;outline-offset:2px}
+.bi-airplane-fill {display:inline-block;transform:rotate(45deg)}
+.hero {display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:22px;padding:clamp(26px,4vw,82px);background:linear-gradient(90deg,#dcf2ffea,transparent 70%),url(../images/hero.jpg) center/cover}
+h1 {font-size:clamp(32px,3.8vw,72px);line-height:1.04;font-weight:800;letter-spacing:-.045em}
+h2 {font-size:clamp(23px,2vw,34px);font-weight:bold;letter-spacing:-.03em}
+h3 {font-size:20px;font-weight:bold;margin:0}
+.carousel {width:min(100%,255px);background:#fffffff2;padding:15px 34px;border-radius:12px;font-size:14px}
+.carousel button {color:#052d62;opacity:1}
+.form-label {font-weight:bold}
+.input-group-text,li i {color:#096dda;background:#e8f4ff}
+li i {font-size:25px;padding:6px 12px;border-radius:50%}
+li:nth-child(2) i {color:#168652;background:#defaea}
+li:nth-child(3) i {color:#b95400;background:#fff0d9}
+li:last-child i {color:#7d36be;background:#f4e8ff}
+small {color:#526075}
+li {padding-bottom:10px}
+.card-img-top {aspect-ratio:1.84;object-fit:cover}
+.badge {padding:8px;font-size:16px}
+#offers {background:linear-gradient(90deg,#28180fc7,#28180f24),url(../images/sunset.jpg) center 65%/cover}
+#offers input {flex:1 1 190px}
+footer .row {background:#0b1c30}
+@media(max-width:767px){
+ .hero {background-image:linear-gradient(90deg,#def1ffed,#def1ff44),url(../images/hero.jpg)}
+ .container {width:100%}
+ .nav-pills button {padding:7px 9px;font-size:14px}
+}

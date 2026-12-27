@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TravelGo • Путешествия</title>
+  <link rel="stylesheet" href="vendor/bootstrap-5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons-1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="vendor/bootstrap-5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body id="top">
+<header class="container">
+  <nav class="navbar navbar-expand-lg py-3">
+    <a class="navbar-brand fw-bold fs-3" href="#top"><i class="bi bi-airplane-fill text-primary"></i> TravelGo</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Меню"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <div class="navbar-nav me-auto gap-lg-3 ms-lg-4">
+        <a class="nav-link active" href="#top">Главная</a>
+        <a class="nav-link" href="#tours">Туры</a>
+        <a class="nav-link" href="#places">Страны</a>
+        <a class="nav-link" href="#offers">Акции</a>
+        <a class="nav-link" href="#contacts">О нас</a>
+      </div>
+      <div class="d-flex align-items-center gap-3 flex-wrap">
+        <a class="header-action" href="#tours" aria-label="Поиск"><i class="bi bi-search" aria-hidden="true"></i></a>
+        <button type="button" class="header-action" aria-label="Избранное"><i class="bi bi-heart" aria-hidden="true"></i></button>
+        <button type="button" class="header-action"><i class="bi bi-person" aria-hidden="true"></i> Войти</button>
+        <a class="btn btn-primary" href="#tours">Подобрать тур</a>
+      </div>
+    </div>
+  </nav>
+</header>
+<main class="container">
+  <section class="hero rounded-4">
+    <div>
+      <h1>Открой мир<br>вместе с TravelGo</h1>
+      <p class="fs-5 my-3">Туры, отели и впечатления<br>в одном месте</p>
+      <div class="d-flex gap-2 flex-wrap">
+        <a class="btn btn-primary" href="#tours">Найти тур</a>
+        <a class="btn btn-light" href="#places">Смотреть предложения</a>
+      </div>
+    </div>
+    <div id="tips" class="carousel slide" aria-label="Рекомендации">
+      <div class="carousel-inner">
+        <div class="carousel-item active"><b>Греция</b><br>Закаты на Санторини</div>
+        <div class="carousel-item "><b>Турция</b><br>Пляжи Антальи</div>
+        <div class="carousel-item "><b>Египет</b><br>Пирамиды Гизы</div>
+      </div>
+      <button class="carousel-control-prev" data-bs-target="#tips" data-bs-slide="prev" aria-label="Назад"><i class="bi bi-chevron-left"></i></button>
+      <button class="carousel-control-next" data-bs-target="#tips" data-bs-slide="next" aria-label="Вперёд"><i class="bi bi-chevron-right"></i></button>
+    </div>
+  </section>
+  <form class="shadow-sm p-4 rounded-4 border" id="tours" action="#places">
+    <div class="row g-3 align-items-end">
+      <div class="col-md-6 col-lg-3"><label for="where" class="form-label">Куда поедем?</label>
+        <div class="input-group"><span class="input-group-text"><i class="bi bi-geo-alt"></i></span><input id="where" class="form-control" placeholder="Страна или город"></div>
+      </div>
+      <div class="col-md-6 col-lg-3"><label class="form-label" for="dates">Даты поездки</label>
+        <input id="dates" class="form-control" placeholder="Заезд — выезд">
+      </div>
+      <div class="col-md-6 col-lg-3"><label for="guests" class="form-label">Кто едет?</label>
+        <select id="guests" class="form-select"><option>1 взрослый</option><option selected>2 взрослых</option><option>2 взрослых и ребёнок</option></select>
+      </div>
+      <div class="col-md-6 col-lg-3"><button class="btn btn-primary w-100"><i class="bi bi-search"></i> Найти туры</button></div>
+    </div>
+  </form>
+  <ul class="row g-3 list-unstyled my-4 pb-3 border-bottom">
+    <li class="col-sm-6 col-lg-3 d-flex align-items-center gap-3"><i class="bi bi-airplane"></i><div><b>Выгодные цены</b><br><small>Сравнение туров</small></div></li>
+    <li class="col-sm-6 col-lg-3 d-flex align-items-center gap-3"><i class="bi bi-shield-check"></i><div><b>Надёжные партнёры</b><br><small>Проверенные отели</small></div></li>
+    <li class="col-sm-6 col-lg-3 d-flex align-items-center gap-3"><i class="bi bi-headset"></i><div><b>Поддержка 24/7</b><br><small>На связи каждый день</small></div></li>
+    <li class="col-sm-6 col-lg-3 d-flex align-items-center gap-3"><i class="bi bi-gift"></i><div><b>Бонусы и скидки</b><br><small>Для постоянных гостей</small></div></li>
+  </ul>
+  <section id="places">
+    <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap mb-3">
+      <h2 class="m-0">Популярные направления</h2>
+      <div class="nav nav-pills" role="tablist">
+        <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#cat0" role="tab">Все</button>
+        <button class="nav-link " data-bs-toggle="pill" data-bs-target="#cat1" role="tab">Пляжный</button>
+        <button class="nav-link " data-bs-toggle="pill" data-bs-target="#cat2" role="tab">Экскурсии</button>
+        <button class="nav-link " data-bs-toggle="pill" data-bs-target="#cat3" role="tab">Городской</button>
+      </div>
+    </div>
+    <div class="tab-content">
+      <div class="tab-pane active" id="cat0" role="tabpanel">
+        <div class="row g-3">
+          <article class="col-md-6 col-lg-3">
+            <div class="card h-100 rounded-4 overflow-hidden">
+              <img src="images/greece.jpg" alt="Санторини" class="card-img-top">
+              <span class="badge rounded-circle position-absolute top-0 end-0 m-2 bg-light text-dark"><i class="bi bi-heart"></i></span>
+              <div class="card-body">
+                <div class="d-flex justify-content-between"><h3>Греция</h3><span><i class="bi bi-star-fill text-warning"></i> 4,9</span></div>
+                <small><i class="bi bi-geo-alt"></i> Санторини</small>
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3"><b>от 85 000 ₽</b><button class="btn btn-sm btn-primary">Подробнее</button></div>
+              </div>
+            </div>
+          </article>
+          <article class="col-md-6 col-lg-3">
+            <div class="card h-100 rounded-4 overflow-hidden">
+              <img src="images/egypt.jpg" alt="Гиза" class="card-img-top">
+              <span class="badge rounded-circle position-absolute top-0 end-0 m-2 bg-light text-dark"><i class="bi bi-heart"></i></span>
+              <div class="card-body">
+                <div class="d-flex justify-content-between"><h3>Египет</h3><span><i class="bi bi-star-fill text-warning"></i> 4,8</span></div>
+                <small><i class="bi bi-geo-alt"></i> Гиза</small>
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3"><b>от 62 000 ₽</b><button class="btn btn-sm btn-primary">Подробнее</button></div>
+              </div>
+            </div>
+          </article>
+          <article class="col-md-6 col-lg-3">
+            <div class="card h-100 rounded-4 overflow-hidden">
+              <img src="images/turkey.jpg" alt="Анталья" class="card-img-top">
+              <span class="badge rounded-circle position-absolute top-0 end-0 m-2 bg-light text-dark"><i class="bi bi-heart"></i></span>
+              <div class="card-body">
+                <div class="d-flex justify-content-between"><h3>Турция</h3><span><i class="bi bi-star-fill text-warning"></i> 4,7</span></div>
+                <small><i class="bi bi-geo-alt"></i> Анталья</small>
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3"><b>от 76 000 ₽</b><button class="btn btn-sm btn-primary">Подробнее</button></div>
+              </div>
+            </div>
+          </article>
+          <article class="col-md-6 col-lg-3">
+            <div class="card h-100 rounded-4 overflow-hidden">
+              <img src="images/dubai.jpg" alt="Дубай" class="card-img-top">
+              <span class="badge rounded-circle position-absolute top-0 end-0 m-2 bg-light text-dark"><i class="bi bi-heart"></i></span>
+              <div class="card-body">
+                <div class="d-flex justify-content-between"><h3>ОАЭ</h3><span><i class="bi bi-star-fill text-warning"></i> 4,9</span></div>
+                <small><i class="bi bi-geo-alt"></i> Дубай</small>
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3"><b>от 95 000 ₽</b><button class="btn btn-sm btn-primary">Подробнее</button></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="tab-pane " id="cat1" role="tabpanel">
+        <div class="row g-3">
+          <article class="col-md-6 col-lg-3">
+            <div class="card h-100 rounded-4 overflow-hidden">
+              <img src="images/greece.jpg" alt="Санторини" class="card-img-top">
+              <span class="badge rounded-circle position-absolute top-0 end-0 m-2 bg-light text-dark"><i class="bi bi-heart"></i></span>
+              <div class="card-body">
+                <div class="d-flex justify-content-between"><h3>Греция</h3><span><i class="bi bi-star-fill text-warning"></i> 4,9</span></div>
+                <small><i class="bi bi-geo-alt"></i> Санторини</small>
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3"><b>от 85 000 ₽</b><button class="btn btn-sm btn-primary">Подробнее</button></div>
+              </div>
+            </div>
+          </article>
+          <article class="col-md-6 col-lg-3">
+            <div class="card h-100 rounded-4 overflow-hidden">
+              <img src="images/turkey.jpg" alt="Анталья" class="card-img-top">
+              <span class="badge rounded-circle position-absolute top-0 end-0 m-2 bg-light text-dark"><i class="bi bi-heart"></i></span>
+              <div class="card-body">
+                <div class="d-flex justify-content-between"><h3>Турция</h3><span><i class="bi bi-star-fill text-warning"></i> 4,7</span></div>
+                <small><i class="bi bi-geo-alt"></i> Анталья</small>
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3"><b>от 76 000 ₽</b><button class="btn btn-sm btn-primary">Подробнее</button></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="tab-pane " id="cat2" role="tabpanel">
+        <div class="row g-3">
+          <article class="col-md-6 col-lg-3">
+            <div class="card h-100 rounded-4 overflow-hidden">
+              <img src="images/egypt.jpg" alt="Гиза" class="card-img-top">
+              <span class="badge rounded-circle position-absolute top-0 end-0 m-2 bg-light text-dark"><i class="bi bi-heart"></i></span>
+              <div class="card-body">
+                <div class="d-flex justify-content-between"><h3>Египет</h3><span><i class="bi bi-star-fill text-warning"></i> 4,8</span></div>
+                <small><i class="bi bi-geo-alt"></i> Гиза</small>
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3"><b>от 62 000 ₽</b><button class="btn btn-sm btn-primary">Подробнее</button></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="tab-pane " id="cat3" role="tabpanel">
+        <div class="row g-3">
+          <article class="col-md-6 col-lg-3">
+            <div class="card h-100 rounded-4 overflow-hidden">
+              <img src="images/dubai.jpg" alt="Дубай" class="card-img-top">
+              <span class="badge rounded-circle position-absolute top-0 end-0 m-2 bg-light text-dark"><i class="bi bi-heart"></i></span>
+              <div class="card-body">
+                <div class="d-flex justify-content-between"><h3>ОАЭ</h3><span><i class="bi bi-star-fill text-warning"></i> 4,9</span></div>
+                <small><i class="bi bi-geo-alt"></i> Дубай</small>
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3"><b>от 95 000 ₽</b><button class="btn btn-sm btn-primary">Подробнее</button></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="offers" class="rounded-4 my-4 p-4 text-white">
+    <div class="row align-items-center g-3">
+      <div class="col-lg-6"><h2>Скидка 10% на летние туры</h2>Получайте подборки путешествий по почте</div>
+      <div class="col-lg-6"><form class="d-flex gap-2 flex-wrap" action="#offers"><input type="email" required class="form-control" aria-label="Электронная почта" placeholder="Ваш email"><button class="btn btn-primary">Подписаться</button></form></div>
+    </div>
+  </section>
+</main>
+<footer class="container text-white" id="contacts">
+  <div class="row g-4 m-0 pb-4 px-2 rounded-top-4">
+    <div class="col-sm-6 col-lg-3"><b class="fs-4"><i class="bi bi-airplane-fill text-info"></i> TravelGo</b><p>Путешествуйте вместе с нами</p></div>
+    <div class="col-sm-6 col-lg-3"><b>Навигация</b><br><a href="#top">Главная</a><br><a href="#places">Направления</a></div>
+    <div class="col-sm-6 col-lg-3"><b>Контакты</b><br>Йошкар-Ола<br>info@travelgo.example</div>
+    <div class="col-sm-6 col-lg-3"><b>Мы в соцсетях</b><br><i class="bi bi-telegram fs-4"></i> <i class="bi bi-youtube fs-4"></i></div>
+  </div>
+</footer>
+</body></html>
