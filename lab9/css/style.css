@@ -1,0 +1,115 @@
+* {box-sizing:border-box}
+:root {--blue:#1367df;--muted:#586d87;--gap:clamp(14px,1.5vw,28px)}
+body {margin:0;display:grid;grid-template-columns:clamp(244px,19vw,328px) minmax(0,1fr);background:#f3f6fb;color:#10243e;min-height:100vh;font:16px/1.35 "Segoe UI",Arial,sans-serif}
+h1,h2,h3,p {margin:0}
+h1 {font-size:clamp(30px,2.4vw,46px);letter-spacing:-.04em}
+h2 {font-size:clamp(21px,1.65vw,32px);letter-spacing:-.025em}
+button {border:none;border-radius:10px;font:inherit;color:inherit;cursor:pointer;background:transparent;transition:background-color .2s,box-shadow .2s,color .2s}
+button:focus-visible {outline:3px solid #ec9f29;outline-offset:3px}
+aside {background:linear-gradient(165deg,#112b4d,#0a1a31);color:white;padding:28px 17px}
+.brand {display:flex;align-items:center;font-size:30px;font-weight:700;gap:10px;letter-spacing:-1px;margin:0 12px 48px}
+.brand img {width:50px}
+aside h2 {margin:0 15px 15px;color:#a8bed7;font-size:13px;text-transform:uppercase;letter-spacing:.1em}
+#cities {display:grid;gap:6px}
+#cities button {display:flex;align-items:center;gap:12px;padding:15px;text-align:left;color:#d9e7fa}
+#cities button::before {content:"";flex:none;width:19px;height:19px;background:url(../images/pin.svg) center/contain no-repeat;opacity:.8}
+#cities button:hover {background:#ffffff18}
+#cities button.selected,#periods button.selected {background:var(--blue);color:white;box-shadow:0 4px 10px #0f60ce21}
+main {padding:clamp(22px,2.5vw,52px)}
+header,.date,#periods,.metrics article,#forecast button {display:flex;align-items:center}
+header {justify-content:space-between;margin-bottom:24px;flex-wrap:wrap;gap:16px}
+.date {margin-top:5px;color:var(--muted);gap:8px}
+.date time::first-letter {text-transform:uppercase}
+.date time {display:block}
+.date svg {width:18px}
+#periods,.metrics article,#forecast button {background:white;box-shadow:0 3px 14px #1a365008;border:1px solid #e6ecf5}
+#periods {border-radius:14px;padding:5px;gap:3px}
+#periods button {padding:10px clamp(14px,1.6vw,32px);font-weight:500;color:#435978}
+#periods button:hover,#forecast button:hover {background:#eef5ff}
+#report {--tint:#3478d5;--shade:#083d99}
+#report.cloud {--tint:#8297b2;--shade:#334e75}
+#report.rain {--tint:#475d83;--shade:#152c56}
+#report.fog {--tint:#9dabba;--shade:#415464}
+#report.storm {--tint:#453d74;--shade:#201b49}
+#report.snow {--tint:#98cbe4;--shade:#225681}
+#report.empty {--tint:#aab8cf;--shade:#314969}
+.panel {isolation:isolate;position:relative;overflow:hidden;border-radius:22px;background:var(--tint);color:white;padding:clamp(28px,3vw,74px);min-height:clamp(245px,20vw,390px);display:flex;flex-direction:column;justify-content:center}
+.panel::before,.panel::after {content:"";position:absolute;inset:0;z-index:-1}
+.panel::before {background:url(../images/mountains.webp) center 63%/cover}
+.panel::after {background:linear-gradient(90deg,var(--shade),transparent 82%);opacity:.88}
+#report:not(.sun) .panel::before {mix-blend-mode:luminosity;opacity:.58}
+#report.storm .panel::before,#report.fog .panel::before {opacity:.32}
+.panel h2 {font-weight:600;max-width:68%}
+.panel strong {font-size:clamp(62px,6.6vw,136px);line-height:1.28;letter-spacing:-.05em}
+.panel p {font-size:clamp(18px,1.45vw,30px)}
+.panel img {position:absolute;width:32%;height:78%;right:6%;top:11%;filter:drop-shadow(0 10px 12px #112c552b)}
+.panel > * {animation:appear .32s ease-out}
+@keyframes appear {from {opacity:0;transform:translateY(5px)} to {opacity:1;transform:translateY(0)}}
+.empty .panel p {max-width:410px;margin-top:18px}
+.grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin-top:var(--gap)}
+.metrics article,#forecast button {border-radius:16px;padding:clamp(16px,1.75vw,32px);gap:clamp(12px,1.2vw,24px)}
+.metrics article>div {flex:1}
+.metrics img {width:clamp(42px,4vw,70px);border-radius:15px;background:#e8f3ff;padding:11px}
+.metrics article:nth-child(2) img {background:#e2f8f4}
+.metrics article:last-child img {background:#f0edff}
+h3,small {display:block;color:var(--muted);font-size:15px;font-weight:400}
+.metrics strong {font-size:clamp(24px,2vw,40px)}
+.metrics strong span {font-size:16px;font-weight:500}
+.meter {margin-top:8px;width:100%;height:6px;border-radius:6px;overflow:hidden;background:#e6effc}
+.meter div {background:#1978ed;height:100%;border-radius:inherit}
+#forecast-title {margin-top:clamp(24px,2.2vw,48px)}
+#forecast button {justify-content:space-between;gap:6px;text-align:left}
+#forecast button.selected {background:#edf5ff;border-color:#2076ec;box-shadow:inset 0 0 0 1px #2076ec}
+#forecast .selected b {color:#1162cd}
+#forecast img {width:27%;max-width:90px}
+#forecast b {font-size:clamp(16px,1.3vw,26px)}
+#forecast strong {font-size:clamp(19px,1.6vw,32px);white-space:nowrap}
+#forecast span:last-child {text-align:right}
+#forecast small {margin-top:4px;font-size:14px}
+@media (max-width:1160px) {
+ .metrics article,#forecast button {padding:16px 12px}
+ .metrics article {gap:9px}
+ .metrics strong span {font-size:14px}
+ #forecast small {font-size:13px}
+}
+@media (max-width:1020px) {
+ body {display:block}
+ aside {padding:14px 20px 19px}
+ .brand {margin:0 0 12px;font-size:24px}
+ .brand img {width:40px}
+ aside h2 {display:none}
+ #cities {grid-template-columns:repeat(3,1fr)}
+ #cities button {padding:10px;font-size:15px;gap:6px;background:#ffffff0b}
+}
+@media (max-width:760px) {
+ main {padding:18px 14px}
+ header {margin-bottom:16px}
+ #periods {flex:1 1 300px}
+ #periods button {flex:1;padding:10px 4px}
+ .grid {grid-template-columns:1fr;gap:9px}
+ .metrics article,#forecast button {padding:13px 18px;gap:16px}
+ .metrics article>div {display:grid;grid-template-columns:1fr auto;align-items:center}
+ .metrics strong {font-size:21px}
+ .meter {grid-column:span 2;margin-top:4px}
+ #forecast img {width:54px}
+ #forecast span {flex:1}
+ .panel img {width:31%;right:4%}
+ .panel {min-height:208px;padding:22px}
+ .panel h2 {font-size:19px}
+ .panel strong {font-size:clamp(44px,12vw,70px)}
+}
+@media (max-width:640px) {
+ #cities {grid-template-columns:repeat(2,minmax(0,1fr))}
+ #cities button {padding:10px 5px;font-size:clamp(12px,3.55vw,15px)}
+ #cities button::before {width:15px;height:15px}
+ aside {padding:10px 12px 14px}
+}
+@media (prefers-reduced-motion:reduce) {
+ .panel > * {animation:none}
+ button {transition:none}
+}
+@media (min-width:761px) {
+ .metrics article>div {position:relative}
+ .metrics article {padding-block:clamp(25px,2.1vw,42px)}
+ .meter {position:absolute;top:100%;margin-top:5px}
+}

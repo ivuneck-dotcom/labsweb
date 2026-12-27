@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210">
+<defs>
+<linearGradient id="cloud" x2="0.15" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b8d7f6"/></linearGradient>
+<radialGradient id="light" cx=".35" cy=".2" r=".75"><stop stop-color="#fff296"/><stop offset=".6" stop-color="#ffd94b"/><stop offset="1" stop-color="#ffab24"/></radialGradient>
+</defs>
+<g transform="translate(156 78) scale(.73)"><g><path transform="rotate(0)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(30)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(60)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(90)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(120)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(150)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(180)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(210)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(240)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(270)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(300)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><path transform="rotate(330)" d="M0 -79v-14" stroke="#ffbf35" stroke-width="9" stroke-linecap="round"/><circle r="65" fill="url(#light)"/></g></g>
+<path transform="translate(0 40)" fill="url(#cloud)" d="M60 140a38 38 0 0 1 2-76 56 56 0 0 1 107-3 40 40 0 1 1 10 79Z"/>
+
+
+
+
+</svg>
