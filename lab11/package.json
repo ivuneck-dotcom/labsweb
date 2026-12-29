@@ -1,0 +1,13 @@
+{
+  "name": "weather-api-13",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "test": "node --env-file=.env test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.13.1"
+  }
+}

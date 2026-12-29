@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210">
+<defs>
+<linearGradient id="cloud" x2="0.15" y2="1"><stop stop-color="#eff4ff"/><stop offset="1" stop-color="#91afd7"/></linearGradient>
+<radialGradient id="light" cx=".35" cy=".2" r=".75"><stop stop-color="#fff296"/><stop offset=".6" stop-color="#ffd94b"/><stop offset="1" stop-color="#ffab24"/></radialGradient>
+</defs>
+
+<path transform="translate(0 0)" fill="url(#cloud)" d="M60 140a38 38 0 0 1 2-76 56 56 0 0 1 107-3 40 40 0 1 1 10 79Z"/>
+<path fill="none" d="M70 154l-13 25M176 154l-13 25" stroke="#3bafff" stroke-linecap="round" stroke-width="11"/>
+<path d="M117 103h36l-27 40h21l-55 61 19-46H92Z" fill="#ffcd29" stroke="#fff1a7" stroke-width="2"/>
+
+
+</svg>
